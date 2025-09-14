@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <Preference
+        android:key="about"
+        android:title="About"
+        android:icon="@drawable/baseline_info_24"
+        android:summary="About"
+        />
+
+    <Preference
+        android:key="support"
+        android:title="Support"
+        android:icon="@drawable/baseline_help_24"
+        android:summary="Contact support"
+        />
+
+    <Preference
+        android:key="clearCache"
+        android:title="Clear cache"
+        android:icon="@drawable/baseline_cached_24"
+        android:summary="Clear app cache"
+        />
+
+    <Preference
+        android:key="Exit"
+        android:title="Exit"
+        android:icon="@drawable/baseline_exit_to_app_24"
+        android:summary="Close the app"
+        />
+
+</PreferenceScreen>
